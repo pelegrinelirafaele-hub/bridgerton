@@ -1,0 +1,358 @@
+/* Corpo */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Dubai Light', sans-serif;
+    background-color: #fdf6f0;
+    color: #3b3a39;
+}
+
+/* Cabeçalho */
+.cabecalho {
+    background-color: #ede6f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    height: 80px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cabecalho img {
+    height: 60px;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.links {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.links a {
+    text-decoration: none;
+    color: #a9749d;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Banner */
+.banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #e7e0f7;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.tituloBanner {
+    font-size: 32px;
+    color: #a9749d;
+    margin-bottom: 10px;
+}
+
+.subTituloBanner {
+    font-size: 18px;
+    color: #3b3a39;
+}
+
+/* Seção de textos - agora estilo galeria */
+.bemVindo {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.texto1,
+.texto2 {
+    background-color: #f9f5f2;
+    padding: 25px;
+    border-radius: 15px;
+    width: 300px; /* mesma largura dos cards da galeria */
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.texto1 h4,
+.texto2 h4 {
+    color: #a9749d;
+    margin-bottom: 10px;
+}
+
+.texto1 p,
+.texto2 p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #3b3a39;
+}
+
+/* Footer */
+.rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #d8cde4;
+    padding: 20px;
+    text-align: center;
+}
+
+.rodape img {
+    height: 40px;
+    margin: 10px 0;
+}
+
+.logoZap img {
+    height: 50px;
+    margin-top: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .bemVindo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .banner {
+        padding: 40px 15px;
+    }
+
+    .tituloBanner {
+        font-size: 28px;
+    }
+
+    .subTituloBanner {
+        font-size: 16px;
+    }
+}
+@media (max-width: 480px) {
+    .imagem-card {
+        width: 100%;
+    }
+
+    .links {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+.links a {
+    text-decoration: none;
+    color: #a9749d; /* rosa antigo */
+    font-weight: bold;
+}
+
+.btnAvaliacao {
+    background-color: #a9749d; /* rosa antigo */
+    color: #fff;
+    border-radius: 25px;
+    border: none;
+    width: 200px;
+    height: 35px;
+    cursor: pointer;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #e7e0f7; /* lilás pálido */
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.tituloBanner {
+    color: #a9749d; /* rosa antigo */
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.subTituloBanner {
+    font-size: 25px;
+    font-weight: normal;
+    color: #3b3a39;
+}
+
+.bemVindo {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 40px;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.texto1,
+.texto2 {
+    flex: 1;
+    min-width: 300px;
+    background-color: #f9f5f2; /* creme claro */
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
+
+.texto1 h4,
+.texto2 h4 {
+    color: #a9749d; /* rosa antigo */
+    margin-bottom: 15px;
+}
+
+.texto1 p,
+.texto2 p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #3b3a39;
+}
+
+.fundoBeneficios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.beneficio1,
+.beneficio2,
+.beneficio3 {
+    background-color: #f9f5f2;
+    color: #a9749d; /* rosa antigo */
+    text-align: center;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.beneficio1 img,
+.beneficio2 img,
+.beneficio3 img {
+    border-radius: 50%;
+    width: 100px;
+}
+
+.avaliacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 60px 20px;
+    gap: 30px;
+}
+
+.fundoFormulario {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+
+.fundoForms {
+    background-color: #f9f5f2;
+    padding: 30px;
+    border-radius: 20px;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.formAvaliacao input {
+    width: 100%;
+    height: 40px;
+    border-radius: 15px;
+    border: 1px solid #d3c6d8; /* borda suave */
+    padding: 0 10px;
+}
+
+.btnFormAvaliacao {
+    background-color: #a9749d;
+    color: #fff;
+    border-radius: 50px;
+    width: 200px;
+    height: 35px;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.rodape {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #d8cde4; /* lilás suave */
+    padding: 20px;
+}
+
+.rodape img {
+    height: 40px;
+    margin: 10px 0;
+}
+
+.logoZap {
+    height: 50px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+}
+
+.galeria {
+    padding: 40px 20px;
+}
+
+.galeria h3 {
+    text-align: center;
+    font-size: 28px;
+    color: #a9749d; /* rosa antigo */
+    margin-bottom: 20px;
+}
+
+.imagem-card {
+    background-color: #f9f5f2;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.imagem-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.imagem-card p {
+    padding: 10px;
+    font-weight: bold;
+    color: #3b3a39;
+}
+
+.imagem-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
